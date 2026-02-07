@@ -1,6 +1,6 @@
 # CI/CD React Pipeline
 
-Projeto demonstrando pipeline CI/CD completo com testes automatizados.
+Projeto simples demonstrando um pipeline CI/CD completo com testes automatizados.
 
 ## 🚀 Tecnologias
 - React + Vite
@@ -8,19 +8,15 @@ Projeto demonstrando pipeline CI/CD completo com testes automatizados.
 - Jest
 - Cypress
 - GitHub Actions
-- Vercel
 
 ## 🔄 Pipeline
 - Lint automático
 - Testes unitários
 - Build de produção
-- Deploy automático
+- Deploy contínuo
 
 ## 📦 Scripts
-- `npm run lint`
-- `npm test`
-- `npm run build`
-- `npm run cypress`
-
-## 🌐 Deploy
-https://seu-link.vercel.app
+- npm run lint
+- npm test
+- npm run build
+- npm run test:e2e

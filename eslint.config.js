@@ -1,9 +1,17 @@
 import js from "@eslint/js";
-import globals from "globals";
-import pluginReact from "eslint-plugin-react";
-import { defineConfig } from "eslint/config";
+import react from "eslint-plugin-react";
 
-export default defineConfig([
-  { files: ["**/*.{js,mjs,cjs,jsx}"], plugins: { js }, extends: ["js/recommended"], languageOptions: { globals: {...globals.browser, ...globals.node} } },
-  pluginReact.configs.flat.recommended,
-]);
+export default [
+	js.configs.recommended,
+	{
+		plugins: { react },
+		files: ["**/*.jsx"],
+		languageOptions: {
+			ecmaVersion: "latest",
+			sourceType: "module",
+		},
+		rules: {
+			"react/react-in-jsx-scope": "off",
+		},
+	},
+];
